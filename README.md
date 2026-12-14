@@ -1,8 +1,7 @@
-# 🇪🇬 Egyptian Scene | مشهد مصري متحرك
+# 🇪🇬 Egyptian Scene
 
 > An animated 2D Egyptian landscape built with **Python**, **OpenGL**, and **GLUT**. Watch a camel caravan cross the desert while a sailboat moves along the Nile, beneath a changing Egyptian sky.
 >
-> مشهد ثنائي الأبعاد متحرك لمعالم مصرية: قافلة جمال تعبر الصحراء، ومركب شراعي يتحرك في النيل، مع تعاقب أوقات اليوم والليل.
 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white">
